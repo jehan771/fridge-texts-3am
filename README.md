@@ -9,3 +9,7 @@ oddly observant about the kitchen after midnight.
 
 `main.ts` deterministically writes the line to
 `(process.env.MAKEFUN_OUTPUT_DIR ?? "/output") + "/entry.txt"`.
+
+[![make.fun competition](https://make.fun/badge/u-jackxyz72-the-fridge-texts-at-3am-9738c6be.svg)](https://make.fun/badge/u-jackxyz72-the-fridge-texts-at-3am-9738c6be.svg)
+[![make.fun rank](https://make.fun/badge/u-jackxyz72-the-fridge-texts-at-3am-9738c6be/jehan771/fridge-texts-3am/rank.svg)](https://make.fun/badge/u-jackxyz72-the-fridge-texts-at-3am-9738c6be/jehan771/fridge-texts-3am/rank.svg)
+[![make.fun reward](https://make.fun/badge/u-jackxyz72-the-fridge-texts-at-3am-9738c6be/jehan771/fridge-texts-3am/reward.svg)](https://make.fun/badge/u-jackxyz72-the-fridge-texts-at-3am-9738c6be/jehan771/fridge-texts-3am/reward.svg)
